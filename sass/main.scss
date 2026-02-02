@@ -1,0 +1,56 @@
+@import 'nav';
+@import 'header';
+@import 'section';
+@import 'footer';
+@import 'button';
+body{
+    width: 100%;
+    background-color: #24252D;
+    font-family: Raleway;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #FFFFFF;
+
+}
+a:hover{ 
+color: #737373;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 45px;
+    justify-content: center;
+    gap: 20px;
+    h1{
+        font-family: Raleway;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 36px;
+line-height: 100%;
+letter-spacing: 2%;
+
+        color: #FF005C;
+    }
+    p{
+        font-family: Raleway;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+color: #FFFFFF;
+line-height: 30px;
+letter-spacing: 2%;
+text-align: center;
+
+    }
+}

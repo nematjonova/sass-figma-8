@@ -1,0 +1,56 @@
+footer{
+    padding: 120px 160px;
+    display: flex;
+    flex-direction: column;
+    gap: 188px;
+    .pp{
+        display: flex;
+        align-items:start;
+        justify-content: space-between;
+      
+        .ff{
+            display: flex;
+            flex-direction:column;
+            gap:  96px;
+        }
+        .ss{
+            display: flex;
+            align-items:start;
+            gap: 104px;
+        }
+        .nft{
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        h2{
+color: white;
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+
+        }
+        p{
+color: white;
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0%;
+
+        }
+    }
+    .fff{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+                p{
+color: white;
+font-weight: 400;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0%;
+
+        }
+    }
+}

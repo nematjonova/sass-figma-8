@@ -1,0 +1,86 @@
+.first{
+   padding: 49px 120px; 
+   .card{
+    display: flex;
+    justify-content:center;
+    gap: 34px;
+    .cards{
+        padding: 47px 49px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        border-radius: 20px;
+        background-color: #202128;
+        width: 213px;
+height: 280px;
+left: 741px;
+
+    }
+    h3{
+        font-family: Raleway;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 18px;
+color: white;
+line-height: 100%;
+letter-spacing: 2%;
+text-align: center;
+
+    }
+    span{
+        font-family: Raleway;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+color: white;
+line-height: 100%;
+letter-spacing: 2%;
+text-align: center;
+
+    }
+   }
+}
+.second{
+    padding: 67px 120px;
+    .big{
+        display: flex;
+        align-items: center;
+        gap: 33px;
+        justify-content: center;
+        padding: 47px;
+        .mini{
+            padding: 23px 21px;
+            background-color: #202128;
+            border-radius: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .texts{
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 12px;
+        }
+        h3{
+            color: white;
+            font-family: Raleway;
+font-weight: 700;
+font-style: Bold;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 2%;
+
+        }
+        span{
+            font-family: Raleway;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+color: white;
+line-height: 100%;
+letter-spacing: 2%;
+
+        }
+    }
+}

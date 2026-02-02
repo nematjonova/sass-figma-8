@@ -1,0 +1,38 @@
+nav input::placeholder {
+    width: 550px;
+height: 40px;
+left: 213.25px;
+opacity: 1;
+border: none;
+gap: 10px;
+border-radius: 10px;
+padding-top: 10px;
+padding-right: 18px;
+padding-bottom: 10px;
+padding-left: 18px;
+background-color: #1B1A21;
+color: #FFFFFF;
+  text-align: justify;
+    padding-left: 64px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    padding: 4px 65px;
+justify-content: center;
+gap: 32px;
+    margin-top: 30px;
+    width: 1440px;
+height: 62px;
+opacity: 1;
+.links{
+    display: flex;
+    align-items: center;
+ gap: 30px;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+}

@@ -1,0 +1,35 @@
+header{
+    display: flex;
+    padding: 186px 120px;
+    align-items: center;
+    justify-content: center;
+    .headtext{
+        display: flex;
+        flex-direction: column;
+        gap: 44px;
+        h2{
+            color: #FF00AE;
+            font-family: Poppins;
+font-weight: 700;
+font-size: 48px;
+line-height: 170%;
+letter-spacing: 0%;
+
+
+        }
+        p{
+            font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+color: white;
+line-height: 26px;
+letter-spacing: 0%;
+
+        }
+        .else{
+            display: flex;
+            align-items: center;
+        }
+    }
+}
